@@ -5,7 +5,7 @@ export default function Header() {
   return (
     <>
       <motion.header
-        className="glass px-4 py-3 mb-6 mx-6 rounded-xl flex items-center justify-between"
+        className="glass px-4 py-3 mb-6 mx-0 sm:mx-6 rounded-xl flex items-center justify-between gap-2"
         initial={{ opacity: 0, y: -10 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.6 }}
@@ -23,7 +23,7 @@ export default function Header() {
           <a href="#projects" className="hover:bg-gradient-to-r hover:from-purple-600 hover:to-cyan-500 hover:bg-clip-text hover:text-transparent transition-all">Proyectos</a>
           <a href="#contact" className="hover:bg-gradient-to-r hover:from-purple-600 hover:to-cyan-500 hover:bg-clip-text hover:text-transparent transition-all">Contacto</a>
         </nav>
-        <button className="sm:hidden text-dark-300"
+        <button aria-label="Abrir o cerrar menú" className="sm:hidden text-dark-300 p-2"
           onClick={() => document.getElementById('mobile-menu').classList.toggle('hidden')}>
           <FaBars />
         </button>

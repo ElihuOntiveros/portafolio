@@ -56,6 +56,11 @@ html {
 }
 
 /* The Glossy Shine Overlay */
+.glass > * {
+	position: relative;
+	z-index: 11;
+}
+
 .glass::before {
 	content: "";
 	position: absolute;

@@ -2,6 +2,17 @@ import { motion } from "framer-motion";
 
 const jobs = [
   {
+    title: "Técnico independiente de soporte y reparación",
+    company: "Por cuenta propia · Parral, Chihuahua",
+    date: "2025–Actualidad",
+    functions: [
+      "Mantenimiento preventivo y correctivo de computadoras y diagnóstico de problemas de hardware y software.",
+      "Diagnóstico y reparación de celulares, con pruebas posteriores de funcionamiento.",
+      "Instalación de módulos RP2040 en Nintendo Switch mediante microsoldadura y verificación de funcionamiento.",
+      "Atención a clientes y gestión de ventas de productos tecnológicos en Mercado Libre.",
+    ],
+  },
+  {
     title: "Diseñador y Programador Web",
     company: "SICWS",
     date: "Ene 2025 - Abril 2025",
@@ -38,9 +49,13 @@ export default function Experience() {
               <div className="inline-block px-3 py-1 bg-white rounded-lg shadow-sm border border-slate-100 mb-2">
                 <p className="font-bold text-sm bg-gradient-to-r from-purple-600 to-cyan-500 bg-clip-text text-transparent">{job.company}</p>
               </div>
-              <p className="text-slate-600 leading-relaxed font-medium bg-white/40 p-3 rounded-xl border border-white/50">
+              {job.functions ? (
+                <ul className="list-disc pl-7 pr-3 py-3 space-y-2 text-slate-600 leading-relaxed font-medium bg-white/40 rounded-xl border border-white/50">
+                  {job.functions.map((item) => <li key={item}>{item}</li>)}
+                </ul>
+              ) : <p className="text-slate-600 leading-relaxed font-medium bg-white/40 p-3 rounded-xl border border-white/50">
                 {job.desc}
-              </p>
+              </p>}
             </div>
             <div className="sm:text-right">
               <span className="inline-block px-4 py-2 text-white rounded-full text-sm font-bold shadow-md bg-gradient-to-r from-purple-600 to-cyan-500">

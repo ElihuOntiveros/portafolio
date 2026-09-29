@@ -13,12 +13,10 @@ export default function About() {
       className=""
     >
       <h2 className="text-3xl font-bold mb-8 text-slate-800 text-center">Sobre mí</h2>
-      <div className="glass p-8 rounded-[40px] bg-white/60 backdrop-blur-xl shadow-sm border border-white/60">
-        <div className="bg-white/50 p-6 rounded-3xl border border-white/60 mb-6 shadow-sm">
+      <div className="glass p-4 sm:p-8 rounded-[40px] bg-white/60 backdrop-blur-xl shadow-sm border border-white/60">
+        <div className="bg-white/50 p-4 sm:p-6 rounded-3xl border border-white/60 mb-6 shadow-sm">
           <p className="text-slate-700 leading-relaxed text-lg font-medium">
-            Ingeniero en Tecnologías de la Información Redes Inteligentes y Ciberseguridad con experiencia en desarrollo. He trabajado en proyectos utilizando tecnologías como React,
-            Angular, Android Studio, Unity, MySQL,Firebird y Godot. Me apasiona diseñar interfaces limpias y
-            funcionales, optimizar rendimiento y ofrecer soluciones intuitivas.
+            Ingeniero en Tecnologías de la Información con experiencia en desarrollo web, soporte técnico y reparación de dispositivos electrónicos. He trabajado con React, Angular, bases de datos y hosting, además de realizar mantenimiento de computadoras, reparación de celulares y microsoldadura por cuenta propia.
           </p>
         </div>
         <div className="flex gap-4 flex-wrap justify-center">

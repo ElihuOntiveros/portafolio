@@ -4,7 +4,7 @@ import profileImg from "../assets/profile.webp";
 export default function Hero() {
   return (
     <motion.section
-      className="text-center mt-12 mb-16 relative z-10 bg-white/40 backdrop-blur-none md:backdrop-blur-md rounded-[50px] p-10 border-4 border-white shadow-xl"
+      className="text-center mt-12 mb-16 relative z-10 bg-white/40 backdrop-blur-none md:backdrop-blur-md rounded-[50px] p-5 sm:p-10 border-4 border-white shadow-xl"
       initial={{ opacity: 0, scale: 0.9 }}
       animate={{ opacity: 1, scale: 1 }}
       transition={{ type: "spring", stiffness: 100 }}
@@ -28,16 +28,16 @@ export default function Hero() {
         </div>
       </div>
 
-      <h1 className="text-5xl sm:text-7xl font-bold mb-4 text-slate-800 tracking-tight">
+      <h1 className="text-4xl sm:text-7xl font-bold mb-4 text-slate-800 tracking-tight">
         Elihu Ontiveros
       </h1>
 
       <p className="text-2xl font-medium mb-6 bg-clip-text text-transparent bg-gradient-to-r from-purple-600 to-cyan-500">
-        Diseñador & Programador Web
+        Desarrollo web · Soporte técnico · Reparación
       </p>
 
       <p className="max-w-2xl mx-auto text-slate-600 mb-8 text-lg leading-relaxed font-medium">
-        Bienvenido a mi portafolio digital. Aquí desarrollo experiencias modernas y eficientes.
+        Soluciones web, mantenimiento de computadoras y reparación de dispositivos electrónicos.
       </p>
 
       <div className="flex items-center justify-center gap-6">

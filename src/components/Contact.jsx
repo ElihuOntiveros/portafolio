@@ -14,13 +14,13 @@ export default function Contact() {
       <p className="text-slate-600 mb-8 font-medium">Conecta conmigo a través de mis redes profesionales:</p>
       <div className="flex flex-wrap justify-center gap-4">
         <a
-          href="martinelihuontiveros@gmail.com"
+          href="mailto:mailto@gmail.com"
           className="glass px-6 py-3 rounded-full text-slate-600 font-bold bg-white hover:text-white transition flex items-center gap-2 group shadow-md border border-white/50 hover:border-purple-400"
           style={{ transition: 'all 0.3s' }}
           onMouseEnter={(e) => e.currentTarget.style.background = "linear-gradient(135deg, #b604f7 0%, #0ae6fa 100%)"}
           onMouseLeave={(e) => e.currentTarget.style.background = "white"}
         >
-          <FaEnvelope className="group-hover:scale-110 transition-transform" /> <span className="text-sm">Email</span>
+          <FaEnvelope className="group-hover:scale-110 transition-transform" /> <span className="text-sm">Correo</span>
         </a>
         <a
           href="https://github.com/elihuontiveros"
