@@ -6,6 +6,8 @@ export default function ProjectCard({
   description,
   tech,
   image,
+  screenshot,
+  screenshotAlt,
   icon,
   demo,
   repo,
@@ -21,12 +23,28 @@ export default function ProjectCard({
     >
       {/* Glossy overlay handled by .glass class */}
 
-      <div className="relative h-48 p-4 bg-white flex items-center justify-center overflow-hidden border-b-4 border-gray-100">
-        {image ? (
+      <div className="relative h-48 bg-white flex items-center justify-center overflow-hidden border-b-4 border-gray-100">
+        {screenshot ? (
+          <a
+            href={screenshot}
+            target="_blank"
+            rel="noreferrer"
+            aria-label={`Ampliar captura de ${title}`}
+            className="block w-full h-full bg-slate-100 focus-visible:outline focus-visible:outline-2 focus-visible:-outline-offset-4 focus-visible:outline-purple-700"
+          >
+            <img
+              src={screenshot}
+              alt={screenshotAlt}
+              loading="lazy"
+              decoding="async"
+              className="w-full h-full object-contain"
+            />
+          </a>
+        ) : image ? (
           <img
             src={image}
             alt=""
-            className="w-full h-full object-contain drop-shadow-md"
+            className="w-full h-full p-4 object-contain drop-shadow-md"
           />
         ) : (
           <div className="w-24 h-24 bg-purple-50 rounded-full flex items-center justify-center text-purple-700">
