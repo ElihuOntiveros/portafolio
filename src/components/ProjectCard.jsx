@@ -1,9 +1,21 @@
-import { motion } from "framer-motion";
+import { motion as Motion } from "framer-motion";
 import { FaExternalLinkAlt, FaGithub } from "react-icons/fa";
 
-export default function ProjectCard({ title, description, tech, image, demo, repo }) {
+export default function ProjectCard({
+  title,
+  description,
+  tech,
+  image,
+  icon,
+  demo,
+  repo,
+  repoLabel = "Ver código",
+  release,
+}) {
+  const Icon = icon;
+
   return (
-    <motion.article
+    <Motion.article
       className="glass rounded-[35px] overflow-hidden flex flex-col min-w-0 h-full bg-white relative"
       whileHover={{ y: -4 }}
     >
@@ -13,12 +25,12 @@ export default function ProjectCard({ title, description, tech, image, demo, rep
         {image ? (
           <img
             src={image}
-            alt={`Tarjeta de ${title}`}
+            alt=""
             className="w-full h-full object-contain drop-shadow-md"
           />
         ) : (
-          <div className="w-24 h-24 bg-gray-200 rounded-full flex items-center justify-center text-gray-400 font-bold text-2xl">
-            ?
+          <div className="w-24 h-24 bg-purple-50 rounded-full flex items-center justify-center text-purple-700">
+            {Icon && <Icon size={40} aria-hidden="true" />}
           </div>
         )}
       </div>
@@ -38,7 +50,7 @@ export default function ProjectCard({ title, description, tech, image, demo, rep
           </ul>
         </div>
 
-        {(demo || repo) && <div className="mt-4 flex flex-wrap justify-center gap-3">
+        {(demo || repo || release) && <div className="mt-4 flex flex-wrap justify-center gap-3">
           {demo && (
             <a href={demo} target="_blank" rel="noreferrer" className="px-4 py-2 flex items-center gap-2 text-white bg-purple-700 rounded-full hover:bg-purple-800 transition-colors shadow-md">
               <FaExternalLinkAlt size={14} aria-hidden="true" /> Ver demo
@@ -46,7 +58,12 @@ export default function ProjectCard({ title, description, tech, image, demo, rep
           )}
           {repo && (
             <a href={repo} target="_blank" rel="noreferrer" className="px-4 py-2 flex items-center gap-2 bg-gray-200 text-slate-700 rounded-full hover:bg-slate-300 transition-colors shadow-md">
-              <FaGithub size={16} aria-hidden="true" /> Ver código
+              <FaGithub size={16} aria-hidden="true" /> {repoLabel}
+            </a>
+          )}
+          {release && (
+            <a href={release} target="_blank" rel="noreferrer" className="px-4 py-2 flex items-center gap-2 bg-gray-200 text-slate-700 rounded-full hover:bg-slate-300 transition-colors shadow-md">
+              <FaExternalLinkAlt size={14} aria-hidden="true" /> Ver versión publicada
             </a>
           )}
         </div>}
@@ -54,6 +71,6 @@ export default function ProjectCard({ title, description, tech, image, demo, rep
 
       {/* Gradient accent bar at bottom */}
       <div className="h-1 w-full absolute bottom-0" style={{ background: "linear-gradient(90deg, #b604f7 0%, #0ae6fa 100%)" }}></div>
-    </motion.article>
+    </Motion.article>
   );
 }

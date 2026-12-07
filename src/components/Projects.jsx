@@ -1,4 +1,5 @@
-import { motion } from "framer-motion";
+import { motion as Motion } from "framer-motion";
+import { FaGamepad, FaVideo } from "react-icons/fa";
 import ProjectCard from "./ProjectCard";
 import img1 from "../assets/project1.svg";
 import img2 from "../assets/project2.svg";
@@ -7,46 +8,70 @@ import img4 from "../assets/project4.svg";
 
 const projects = [
   {
+    title: "SGCV · Invernadero inteligente",
+    description:
+      "Sistema de monitoreo de temperatura y control manual de ventilación con ESP32. La demo simula tres sensores y permite consultar gráficas, configurar el catálogo y accionar los ventiladores.",
+    tech: "Angular • Node.js • PostgreSQL • ESP32",
+    image: img4,
+    demo: "https://elihuontiveros.github.io/SGCV-Demo/",
+    repo: "https://github.com/ElihuOntiveros/SGCV-Demo",
+    repoLabel: "Código de la demo",
+  },
+  {
+    title: "SNEMAPS",
+    description:
+      "Portal de vacantes desarrollado para el Servicio Nacional del Empleo. La demo permite filtrar vacantes ficticias en un mapa o una tabla y publicar ejemplos que se guardan en el navegador.",
+    tech: "PHP • MySQL • JavaScript • Leaflet",
+    image: img2,
+    demo: "https://elihuontiveros.github.io/snemaps-demo/",
+    repo: "https://github.com/ElihuOntiveros/snemaps-demo",
+    repoLabel: "Código de la demo",
+  },
+  {
+    title: "Sonic R 64",
+    description:
+      "Port no oficial para Nintendo 64. El prototipo tiene cinco circuitos jugables, Grand Prix y Time Attack. La versión pública v0.1.0-docs reúne capturas, mediciones y un analizador de rendimiento.",
+    tech: "Pyrite64 • libdragon • Tiny3D • Python",
+    icon: FaGamepad,
+    repo: "https://github.com/ElihuOntiveros/sonic-r-64",
+    repoLabel: "Documentación",
+    release: "https://github.com/ElihuOntiveros/sonic-r-64/releases/tag/v0.1.0-docs",
+  },
+  {
+    title: "Sonic Mania 64",
+    description:
+      "Port nativo parcial para Nintendo 64 con Green Hill Zone Act 1 jugable y vistas previas de otros mapas. Incluye conversores de RSDKv5 y pruebas reproducibles. Requiere Expansion Pak y una copia del juego para PC para compilar.",
+    tech: "C++ • Pyrite64 • libdragon • RSDKv5",
+    icon: FaGamepad,
+    repo: "https://github.com/ElihuOntiveros/SonicMania64",
+  },
+  {
     title: "DigitReports",
     description:
-      "Aplicación web de reportes que recopila y muestra bases de datos Firebird sobre establecimientos, con filtros por fechas y un generador de reportes.",
-    tech: "React • Quarkus • Firebird",
+      "Aplicación web de reportes que consulta datos de establecimientos en Firebird y permite filtrar por fecha y generar reportes de ventas.",
+    tech: "React • TypeScript • Quarkus • Firebird",
     image: img1,
-    demo: "",
-    repo: ""
   },
   {
-    title: "Invernadero Inteligente",
+    title: "Strike",
     description:
-      "Aplicación web para el control de un invernadero inteligente, con sensores de temperatura, humedad y luz.",
-    tech: "Angular • Arduino • MySQL",
-    image: img4,
-    demo: "",
-    repo: "https://github.com/elihuontiveros/invernadero-inteligente"
-  },
-  {
-    title: "SneMaps",
-    description:
-      "Muestra vacantes laborales en un mapa usando Angular y Google Maps API. Proyecto colaborativo con el Servicio Estatal de Empleo.",
-    tech: "Angular • Google Maps API • MySQL",
-    image: img2,
-    demo: "",
-    repo: "https://github.com/elihuontiveros/snemaps"
+      "Prototipo de visión por computadora que detecta una pelota con una cámara, estima su velocidad y guarda las mediciones en un archivo CSV.",
+    tech: "Python • OpenCV • NumPy",
+    icon: FaVideo,
+    repo: "https://github.com/ElihuOntiveros/Strike",
   },
   {
     title: "TourhiApp",
     description:
-      "App Móvil de realidad aumentada para mostrar monumentos históricos de Parral, Chihuahua con modelos 3D en el entorno real.",
+      "Aplicación móvil de realidad aumentada que muestra modelos 3D de monumentos históricos de Parral, Chihuahua.",
     tech: "Kotlin • Java • Unity",
     image: img3,
-    demo: "",
-    repo: "https://github.com/elihuontiveros/TourhiApp"
   },
 ];
 
 export default function Projects() {
   return (
-    <motion.section
+    <Motion.section
       id="projects"
       initial={{ opacity: 0 }}
       whileInView={{ opacity: 1 }}
@@ -54,15 +79,10 @@ export default function Projects() {
     >
       <h2 className="text-3xl font-bold mb-8 text-center text-slate-700">Proyectos</h2>
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-        {projects.map((p, i) => (
-          <ProjectCard key={i} {...p} />
+        {projects.map((project) => (
+          <ProjectCard key={project.title} {...project} />
         ))}
-
-        {/* Placeholder "Empty Channels" for aesthetic */}
-        <div className="hidden lg:flex items-center justify-center bg-white/20 rounded-[35px] border-4 border-white/40 h-64 text-slate-400 font-bold text-xl shadow-inner">
-          Proximamente...
-        </div>
       </div>
-    </motion.section>
+    </Motion.section>
   );
 }
