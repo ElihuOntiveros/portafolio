@@ -1,21 +1,20 @@
 import { motion as Motion } from "framer-motion";
 import { FaExternalLinkAlt, FaGithub } from "react-icons/fa";
+import ProjectGallery from "./ProjectGallery";
 
 export default function ProjectCard({
   title,
   description,
   tech,
   image,
-  screenshot,
-  screenshotAlt,
-  icon,
+  screenshots,
+  galleryCover,
+  galleryLabel,
   demo,
   repo,
   repoLabel = "Ver código",
   release,
 }) {
-  const Icon = icon;
-
   return (
     <Motion.article
       className="glass rounded-[35px] overflow-hidden flex flex-col min-w-0 h-full bg-white relative"
@@ -24,34 +23,23 @@ export default function ProjectCard({
       {/* Glossy overlay handled by .glass class */}
 
       <div className="relative h-48 bg-white flex items-center justify-center overflow-hidden border-b-4 border-gray-100">
-        {screenshot ? (
-          <a
-            href={screenshot}
-            target="_blank"
-            rel="noreferrer"
-            aria-label={`Ampliar captura de ${title}`}
-            className="block w-full h-full bg-slate-100 focus-visible:outline focus-visible:outline-2 focus-visible:-outline-offset-4 focus-visible:outline-purple-700"
-          >
-            <img
-              src={screenshot}
-              alt={screenshotAlt}
-              loading="lazy"
-              decoding="async"
-              className="w-full h-full object-contain"
-            />
-          </a>
-        ) : image ? (
+        {screenshots?.length ? (
+          <ProjectGallery title={title} screenshots={screenshots} cover={galleryCover} label={galleryLabel} />
+        ) : image && (
           <img
-            src={image}
-            alt=""
-            className="w-full h-full p-4 object-contain drop-shadow-md"
+            src={image.src}
+            alt={image.alt}
+            loading="lazy"
+            decoding="async"
+            className="h-full w-full bg-slate-100 object-contain"
           />
-        ) : (
-          <div className="w-24 h-24 bg-purple-50 rounded-full flex items-center justify-center text-purple-700">
-            {Icon && <Icon size={40} aria-hidden="true" />}
-          </div>
         )}
       </div>
+      {image && (
+        <p className="bg-slate-50 px-3 py-1.5 text-center text-xs text-slate-600">
+          <a href={image.source} target="_blank" rel="noreferrer" className="underline">{image.credit}</a>
+        </p>
+      )}
 
       <div className="p-5 flex-grow flex flex-col justify-between bg-gradient-to-b from-white to-gray-50">
         <div>
