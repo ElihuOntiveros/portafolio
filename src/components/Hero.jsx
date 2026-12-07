@@ -29,15 +29,15 @@ export default function Hero() {
       </div>
 
       <h1 className="text-4xl sm:text-7xl font-bold mb-4 text-slate-800 tracking-tight">
-        Elihu Ontiveros
+        Martin Elihu Ontiveros Escárcega
       </h1>
 
       <p className="text-2xl font-medium mb-6 bg-clip-text text-transparent bg-gradient-to-r from-purple-600 to-cyan-500">
-        Ingeniero en TI · Soporte técnico y desarrollo de sistemas
+        Ingeniero en TI · Redes, soporte técnico y electrónica
       </p>
 
       <p className="max-w-2xl mx-auto text-slate-600 mb-8 text-lg leading-relaxed font-medium">
-        Diagnostico fallas de hardware y software, doy soporte a clientes y desarrollo aplicaciones web y prototipos con ESP32. Trabajo en Hidalgo del Parral, Chihuahua.
+        Configuro redes LAN y Wi-Fi, doy soporte a usuarios y diagnostico fallas electrónicas a nivel componente. Trabajo en Hidalgo del Parral, Chihuahua.
       </p>
 
       <div className="flex flex-wrap items-center justify-center gap-3">

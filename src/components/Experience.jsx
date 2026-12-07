@@ -1,40 +1,36 @@
-import { motion } from "framer-motion";
+import { motion as Motion } from "framer-motion";
 
 const jobs = [
   {
-    title: "Técnico independiente de soporte y reparación",
-    company: "Por cuenta propia · Parral, Chihuahua",
-    date: "2025–Actualidad",
+    title: "Técnico independiente en soporte y diagnóstico electrónico",
+    company: "Por cuenta propia · Hidalgo del Parral, Chihuahua",
+    date: "Dic 2025 – Actualidad",
     functions: [
-      "Mantenimiento preventivo y correctivo de computadoras y diagnóstico de problemas de hardware y software.",
-      "Diagnóstico y reparación de celulares, con pruebas posteriores de funcionamiento.",
-      "Instalación de módulos RP2040 en Nintendo Switch mediante microsoldadura y verificación de funcionamiento.",
-      "Atención a clientes y gestión de ventas de productos tecnológicos en Mercado Libre.",
+      "Diagnóstico y reparación a nivel componente en placas PCB con multímetro y microsoldadura. Integración de RP2040 y ESP32, reemplazo de circuitos integrados y puertos, y reconstrucción de pistas.",
+      "Mantenimiento preventivo y correctivo de computadoras, actualización de firmware y resolución de fallas de hardware y software.",
+      "Atención a clientes, gestión de garantías y seguimiento posventa de equipo tecnológico en Mercado Libre.",
     ],
   },
   {
-    title: "Diseñador y Programador Web",
-    company: "SICWS",
-    date: "Ene 2025 - Abril 2025",
-    desc: "Diseño y programación de páginas web, hosting y manejo de bases de datos.",
+    title: "Desarrollador Frontend Jr. (prácticas profesionales)",
+    company: "SICWS · Sistema de Reportes Empresariales",
+    date: "Dic 2024 – Abr 2025",
+    desc: "Desarrollo de interfaces en React para reportes empresariales, integración de datos del backend y corrección de incidencias durante pruebas e implementación.",
   },
   {
-    title: "Diseñador y Programador Web",
-    company: "Servicio Nacional del Empleo (SNE)",
-    date: "Abr 2023 - Sep 2023",
-    desc: "Diseño y programación de páginas web, hosting y manejo de bases de datos.",
-  },
-  {
-    title: "Capturista de datos",
-    company: "Instituto Estatal Electoral",
-    date: "Mar 2022 - Jun 2022",
-    desc: "Captura de documentos y boletas en procesos electorales.",
+    title: "Soporte técnico y desarrollador web",
+    company: "Servicio Nacional del Empleo",
+    date: "Abr 2023 – Sep 2023",
+    functions: [
+      "Soporte a usuarios, mantenimiento de equipos y apoyo en la configuración básica de la red interna.",
+      "Mantenimiento de sitios institucionales, apoyo en gestión de hosting y consultas en MySQL para resolver incidencias.",
+    ],
   },
 ];
 
 export default function Experience() {
   return (
-    <motion.section
+    <Motion.section
       id="experience"
       initial={{ opacity: 0 }}
       whileInView={{ opacity: 1 }}
@@ -65,6 +61,6 @@ export default function Experience() {
           </div>
         ))}
       </div>
-    </motion.section>
+    </Motion.section>
   );
 }

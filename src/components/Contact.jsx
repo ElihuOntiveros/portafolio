@@ -1,5 +1,5 @@
 import { motion as Motion } from "framer-motion";
-import { FaGithub, FaLinkedin } from "react-icons/fa";
+import { FaEnvelope, FaGithub, FaLinkedin } from "react-icons/fa";
 
 export default function Contact() {
   return (
@@ -11,8 +11,13 @@ export default function Contact() {
       className="text-center"
     >
       <h2 className="text-3xl font-bold mb-6 text-slate-800">Contacto</h2>
-      <p className="text-slate-600 mb-8 font-medium">Contáctame por LinkedIn o consulta mis repositorios en GitHub.</p>
       <div className="flex flex-wrap justify-center gap-4">
+        <a
+          href="mailto:martinelihuontiveros@gmail.com"
+          className="glass px-6 py-3 rounded-full text-slate-600 font-bold bg-white hover:text-purple-800 transition flex items-center gap-2 shadow-md border border-white/50 hover:border-purple-400"
+        >
+          <FaEnvelope aria-hidden="true" /> <span className="text-sm">Correo</span>
+        </a>
         <a
           href="https://github.com/elihuontiveros"
           target="_blank"

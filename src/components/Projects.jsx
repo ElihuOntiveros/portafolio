@@ -26,7 +26,7 @@ const projects = [
   {
     title: "SGCV · Invernadero inteligente",
     description:
-      "Prototipo de monitoreo y ventilación en red local. El ESP32 envía lecturas por WebSocket a Node.js, que las guarda en PostgreSQL y las envía al panel de Angular. La demo usa tres sensores simulados.",
+      "Prototipo de monitoreo y ventilación con acceso desde redes locales y externas. El ESP32 envía lecturas por WebSocket a Node.js para guardarlas en PostgreSQL y mostrarlas en Angular. La demo usa sensores simulados.",
     tech: "Angular • Node.js • PostgreSQL • ESP32 • WebSocket",
     screenshots: [
       { src: sgcvScreenshot, caption: "Panel de temperaturas de los tres sensores simulados" },
@@ -55,7 +55,7 @@ const projects = [
     title: "Sonic R 64",
     description:
       "Port no oficial para Nintendo 64. El prototipo tiene cinco circuitos jugables, Grand Prix y Time Attack. La versión pública v0.1.0-docs reúne capturas, mediciones y un analizador de rendimiento.",
-    tech: "Pyrite64 • libdragon • Tiny3D • Python",
+    tech: "C++ • Pyrite64 • libdragon • Tiny3D • Python",
     screenshots: [
       { src: sonicRScreenshot, caption: "Parrilla de salida de Resort Island" },
       { src: radicalCity, caption: "Salida de Radical City frente al túnel iluminado" },
