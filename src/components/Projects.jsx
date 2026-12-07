@@ -26,8 +26,8 @@ const projects = [
   {
     title: "SGCV · Invernadero inteligente",
     description:
-      "Sistema de monitoreo de temperatura y control manual de ventilación con ESP32. La demo simula tres sensores y permite consultar gráficas, configurar el catálogo y accionar los ventiladores.",
-    tech: "Angular • Node.js • PostgreSQL • ESP32",
+      "Prototipo de monitoreo y ventilación en red local. El ESP32 envía lecturas por WebSocket a Node.js, que las guarda en PostgreSQL y las envía al panel de Angular. La demo usa tres sensores simulados.",
+    tech: "Angular • Node.js • PostgreSQL • ESP32 • WebSocket",
     screenshots: [
       { src: sgcvScreenshot, caption: "Panel de temperaturas de los tres sensores simulados" },
       { src: sgcvVentilation, caption: "Controles de ventilación simulados" },
